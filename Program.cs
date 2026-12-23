@@ -21,6 +21,6 @@ internal class Program
         Console.WriteLine($"Приятно познакомиться, {name}!");
         Console.WriteLine($"Город проживания: {city}.");
         Console.WriteLine($"Сейчас в твоём городе условная погода: {weather}.");
-        Console.WriteLine("Данные о погоде являются учебными.");
+Console.WriteLine("Погода выбрана случайно для демонстрации Git.");
     }
 }
